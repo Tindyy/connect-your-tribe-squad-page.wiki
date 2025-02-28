@@ -1,7 +1,7 @@
 ## Vragenlijst
 * 1. Ik kan uitleggen wat NodeJS is en waarvoor het gebruikt wordt -> 1
 * 2. Ik weet wat het doel van package.json is en heb hier aanpassingen ingemaakt -> 1
-* 3. Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js -> 2
+* 3. Ik heb met npm packages geïnstalleerd en gebruikt in het bestand server.js -> 3
 * 4. Ik kan met commando’s in de terminal een NodeJS project stoppen en starten -> 3
 * 5. Ik weet waarom ik mijn NodeJS project regelmatig moet herstarten en kan dit uitleggen -> 2
 * 6. Ik heb een strategie voor debuggen inNodeJS -> 2 
