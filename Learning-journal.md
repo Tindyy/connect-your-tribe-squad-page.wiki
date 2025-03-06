@@ -1,7 +1,7 @@
 ## Nesting
 27-02
 
-I learned how to nest media queries in my css ([relevant commit](https://github.com/Mikiyas-hs/connect-your-tribe-team-squad-page/commit/8417bf30e7a6736423b6b241dc2ec0872b0c7fbc)), I could even explain to another student ([relevant issue ](https://github.com/saschavanvliet/connect-your-tribe-squad-page/issues/14#issuecomment-2661611003)) why it's better to nest mediaqueries and what it is. I had explained it to her in class and then I created an issue on the topic.
+I've learned how to nest media queries in my css ([relevant commit](https://github.com/Mikiyas-hs/connect-your-tribe-team-squad-page/commit/8417bf30e7a6736423b6b241dc2ec0872b0c7fbc)), I could even explain to another student ([relevant issue ](https://github.com/saschavanvliet/connect-your-tribe-squad-page/issues/14#issuecomment-2661611003)) why it's better to nest mediaqueries and what it is. I had explained it to her in class and then I created an issue on the topic.
 
 
 
