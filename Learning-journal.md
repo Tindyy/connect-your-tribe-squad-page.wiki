@@ -1,3 +1,10 @@
+## 3 stappenplan JS
+
+![WhatsApp Image 2025-03-06 at 17 15 04](https://github.com/user-attachments/assets/48fb143a-a236-4966-8cd8-8ce11acec4d3)
+![WhatsApp Image 2025-03-06 at 17 11 34](https://github.com/user-attachments/assets/8fb895a3-b9da-4396-92aa-af43184ea54a)
+
+
+
 ## Nesting
 27-02
 
